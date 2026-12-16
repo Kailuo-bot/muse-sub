@@ -189,8 +189,10 @@ def ensure_geoip():
     try:
         import maxminddb
     except ImportError:
+        target = os.path.join(ROOT, "pylib")
         subprocess.check_call([sys.executable, "-m", "pip", "install",
-                               "--user", "-q", "maxminddb"])
+                               "-q", "--target", target, "maxminddb"])
+        sys.path.insert(0, target)
         import maxminddb
     return maxminddb.open_database(db_path)
 
@@ -579,7 +581,20 @@ if __name__ == "__main__":
     try:
         main()
     except Exception:
-        log("FATAL:\n" + traceback.format_exc())
+        tb = traceback.format_exc()
+        log("FATAL:\n" + tb)
+        try:
+            with open(os.path.join(RESULTS, "summary.json"), "w",
+                      encoding="utf-8") as f:
+                json.dump({
+                    "tested_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ",
+                                                   time.gmtime()),
+                    "valid": False, "published": False,
+                    "publish_reason": "fatal error, see debug.log",
+                    "error_tail": tb.strip().splitlines()[-1],
+                }, f, ensure_ascii=False, indent=1)
+        except Exception:
+            pass
     finally:
         with open(os.path.join(RESULTS, "debug.log"), "w",
                   encoding="utf-8") as f:
