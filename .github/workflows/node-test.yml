@@ -1,10 +1,13 @@
 name: node-test
 
 on:
-  push:
-    paths:
-      - "node-test/trigger.txt"
+  schedule:
+    - cron: "17 */2 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: node-test
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -26,7 +29,7 @@ jobs:
           chmod +x mihomo
           ./mihomo -v
 
-      - name: Run delay tests
+      - name: Run pipeline (fetch, build, test, publish verified)
         run: python3 node-test/test_all.py
 
       - name: Publish results to test-results branch
