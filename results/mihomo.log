@@ -1,0 +1,5 @@
+time="2026-12-19T18:24:57.811511816Z" level=info msg="Start initial configuration in progress"
+time="2026-12-19T18:24:57.841113781Z" level=info msg="Geodata Loader mode: memconservative"
+time="2026-12-19T18:24:57.841170351Z" level=info msg="Geosite Matcher implementation: succinct"
+time="2026-12-19T18:24:57.841285784Z" level=info msg="Initial configuration complete, total time: 29ms"
+time="2026-12-19T18:25:18.964754232Z" level=warning msg="Mihomo shutting down"
