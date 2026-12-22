@@ -1,8 +1,8 @@
 # muse v4 —— Clash Meta (mihomo) 配置
 # v4 规则(2026-11-09 用户指定): 只收美国(US)的节点;
 #          地区按服务器 IP 归属判定, CDN 前置节点按节点名标注的国家判定, 无法判定地区的一律不收。
-# v5 验证(2026-12-22 17:34 UTC GitHub Actions 自动更新): 候选 517 个美国节点端到端测速,
-#          本文件仅含测通的 42 个节点(双死对照正常);
+# v5 验证(2026-12-22 23:05 UTC GitHub Actions 自动更新): 候选 527 个美国节点端到端测速,
+#          本文件仅含测通的 55 个节点(双死对照正常);
 #          测通只证明节点全球真活, 不保证国内网络直连可达, 自动选择组会再筛一层。
 mixed-port: 7890
 allow-lan: false
@@ -24,7 +24,32 @@ dns:
 proxies:
 - alterId: 0
   cipher: auto
-  name: cheng·🇺🇸 美国 | USA 11
+  name: cheng·🇺🇸 美国 | USA 18
+  port: 1270
+  server: 172.111.38.11
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
+  type: ss
+- name: anaer·美国 261
+  type: vmess
+  network: tcp
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: aes-128-gcm
+- alterId: 0
+  cipher: auto
+  name: ermaozi·🇺🇸 美国 | USA 12
   port: 11371
   server: 185.230.230.6
   servername: xmfhlpy.com
@@ -47,6 +72,12 @@ proxies:
   tls: false
   alterId: 0
   cipher: aes-128-gcm
+- cipher: aes-256-gcm
+  name: ermaozi·🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.63
+  type: ss
 - name: ermaozi·US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -55,20 +86,47 @@ proxies:
   type: http
   udp: true
 - cipher: aes-256-gcm
-  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
+  name: 'cheng·🇺🇸 美国 | USA #13'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 40.27.216.63
+  server: 67.220.74.31
   type: ss
+  udp: true
 - name: ermaozi·🇺🇸US_16|2.1MB/s
   password: 75bPoRcB
   port: 62000
   server: 216.132.114.27
   type: socks5
   username: JzufiJ62
+- cipher: aes-256-gcm
+  name: 'cheng·🇺🇸 美国 | USA #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.140.227
+  type: ss
+- name: anaer·美国 267
+  type: vmess
+  network: tcp
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  tls: false
+  alterId: 0
+  cipher: auto
 - alterId: 0
   cipher: auto
-  name: 'cheng·🇺🇸 美国 | USA #9'
+  name: cheng·🇺🇸 美国 | USA 7
+  port: 1270
+  server: 40.27.216.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: cheng·🇺🇸US_4|3.7MB/s
   network: tcp
   port: 1270
   server: 40.27.216.35
@@ -79,26 +137,27 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 5
+  server: 173.232.182.170
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
 - alterId: 0
   cipher: auto
-  name: cheng·🇺🇸 美国 | USA 5
+  name: cheng·🇺🇸 美国 | USA 13
   port: 1270
-  server: 173.232.182.170
+  server: 68.67.199.206
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 4
-  port: 11371
-  server: 173.232.182.114
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
@@ -111,19 +170,55 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸US_7|3.3MB/s
+  port: 11371
+  server: 173.232.182.114
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸 美国 | USA 17
+  port: 1270
+  server: 173.232.182.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 'cheng·🏳[www.v2nodes.com] ss- #6'
+  name: 'cheng·🇺🇸 美国 | USA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 76.9.109.81
+  server: 158.173.4.9
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 'cheng·🇺🇸 美国 | USA #5'
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 76.9.109.36
   type: ss
-  udp: true
+- cipher: aes-256-gcm
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.81
+  type: ss
+- name: anaer·美国 253
+  type: vmess
+  network: tcp
+  server: 129.146.143.80
+  port: 48111
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  tls: false
+  alterId: 0
+  cipher: auto
 - name: anaer·美国 223
   type: vmess
   network: tcp
@@ -134,18 +229,35 @@ proxies:
   alterId: 0
   cipher: auto
 - cipher: aes-256-gcm
-  name: cheng·🇺🇸US_5|3.6MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.18
-  type: ss
-- cipher: aes-256-gcm
   name: cheng·🇺🇸US_1|2.0MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.122.130.27
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸US_5|3.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.18
+  type: ss
+- cipher: aes-256-gcm
+  name: ermaozi·🇬🇧[www.v2nodes.com] ss-GB-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸 美国 | USA 12
+  port: 11371
+  server: 76.9.109.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: cheng·🇺🇸US_2|2.1MB/s
@@ -156,17 +268,11 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: cheng·🇬🇧[www.v2nodes.com] ss-GB-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.9
-  type: ss
 - alterId: 0
   cipher: auto
   name: cheng·🇺🇸 美国 | USA 9
   port: 1270
-  server: 45.43.192.62
+  server: 76.9.109.80
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -175,9 +281,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: ermaozi·🇺🇸 美国 | USA 14
-  port: 11371
-  server: 76.9.109.42
+  name: cheng·🇬🇧 英国 | GBR
+  port: 1270
+  server: 176.126.194.35
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -195,16 +301,23 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 7
-  port: 11371
-  server: 45.43.206.132
-  servername: xmfhlpy.com
+- name: ermaozi·🇺🇸US-🚀@VPNine1
+  password: a1af96a453698e684a4837a5112cb1b2
+  port: 443
+  server: 129.153.220.80
   skip-cert-verify: true
-  tls: true
+  tls: false
+  type: hysteria2
+- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 7
+  server: 45.43.206.132
+  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
   name: cheng·🇺🇸US_22|2.3MB/s
@@ -220,9 +333,9 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: ermaozi·🇺🇸 美国 | USA 10
+  name: cheng·🇬🇧 英国 | GBR 2
   port: 1270
-  server: 188.208.51.17
+  server: 185.122.130.17
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -244,6 +357,39 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
+  name: cheng·🇺🇸 美国 | USA
+  port: 1270
+  server: 45.43.192.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: ermaozi·🇺🇸 美国 | USA 5
+  port: 11371
+  server: 176.116.34.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: ermaozi·🇺🇸 美国 | USA 10
+  port: 1270
+  server: 188.208.51.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: cheng·🇺🇸US_26|2.4MB/s
   network: tcp
   port: 11371
@@ -255,17 +401,14 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 12
-  port: 11371
-  server: 176.116.34.6
-  servername: xmfhlpy.com
+- name: ermaozi·🇺🇸US_12|3.3MB/s
+  port: 9002
+  server: 138.199.35.200
   skip-cert-verify: true
   tls: true
-  type: vmess
+  type: http
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
 - name: ermaozi·🇺🇸US_13|1.1MB/s
   port: 9002
   server: 138.199.35.212
@@ -273,6 +416,18 @@ proxies:
   tls: true
   type: http
   udp: true
+  x-toolall-mihomo: true
+- name: ermaozi·🇺🇸US_9|3.5MB/s|R002-260618
+  password: 'null'
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  sni: 138.199.35.219
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
   x-toolall-mihomo: true
 - name: ermaozi·🇺🇸US_11|3.5MB/s|R002-260618
   password: 'null'
@@ -294,33 +449,6 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: ermaozi·🇺🇸US-🚀@VPNine1
-  password: a1af96a453698e684a4837a5112cb1b2
-  port: 443
-  server: 129.153.220.80
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: ermaozi·🇺🇸US_12|3.3MB/s
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: ermaozi·🇺🇸US_9|3.5MB/s|R002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
 - name: ermaozi·🇺🇸US_10|3.1MB/s
   password: 'null'
   port: 9002
@@ -329,14 +457,21 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: ermaozi·🇺🇸US_14|2.1MB/s
-  port: 9443
-  server: 38.95.111.226
+- name: anaer·美国 225
+  type: vless
+  network: ws
+  server: 38.107.236.166
+  port: 8443
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  servername: 3h-unitedstates3.09vpn.com
   skip-cert-verify: true
   tls: true
-  type: http
   udp: true
-  x-toolall-mihomo: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+    path: /vless/
 - alpn:
   - h2
   - http/1.1
@@ -356,13 +491,19 @@ proxies:
     mode: auto
     path: /requestdatasources
     x-padding-bytes: 100-1000
-- name: 'cheng·🇯🇵 日本 | JPN #1'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+- name: ermaozi·🇷🇺 俄罗斯 | RUS
+  server: 200.165.230.156
+  port: 443
+  type: vless
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q
+    short-id: 4fa44664f6a566d3
+  servername: nordway.superbuba.top
+  client-fingerprint: firefox
+  network: tcp
   udp: true
 - name: ermaozi·🇨🇳 CN_34
   server: 87191.sdwan.digitaldashcloud.com
@@ -378,6 +519,31 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- name: anaer·美国 271
+  type: vmess
+  network: tcp
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: 'cheng·🇩🇪 德国 | DEU #2'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: ermaozi·🇺🇸US_14|2.1MB/s
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: ermaozi·🇹🇭[www.v2nodes.com] vless-TH-1...
   network: ws
   port: 80
@@ -390,42 +556,6 @@ proxies:
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
     path: /put
-- name: anaer·美国 271
-  type: vmess
-  network: tcp
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 253
-  type: vmess
-  network: tcp
-  server: 129.146.143.80
-  port: 48111
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-  tls: false
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 267
-  type: vmess
-  network: tcp
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 261
-  type: vmess
-  network: tcp
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: aes-128-gcm
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -436,48 +566,61 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
-  - cheng·🇺🇸 美国 | USA 11
+  - cheng·🇺🇸 美国 | USA 18
+  - cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
+  - anaer·美国 261
+  - ermaozi·🇺🇸 美国 | USA 12
   - 'ermaozi·🇺🇸 美国 | USA #13'
   - anaer·美国 263
+  - ermaozi·🇺🇸[www.v2nodes.com] ss-US-1626...
   - ermaozi·US_speednode_0027
-  - cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
+  - 'cheng·🇺🇸 美国 | USA #13'
   - ermaozi·🇺🇸US_16|2.1MB/s
-  - 'cheng·🇺🇸 美国 | USA #9'
-  - cheng·🇺🇸 美国 | USA 5
-  - cheng·🇺🇸 美国 | USA 4
-  - ermaozi·🇺🇸 美国 | USA 17
-  - 'cheng·🏳[www.v2nodes.com] ss- #6'
-  - 'cheng·🇺🇸 美国 | USA #5'
-  - anaer·美国 223
-  - cheng·🇺🇸US_5|3.6MB/s
-  - cheng·🇺🇸US_1|2.0MB/s
-  - cheng·🇺🇸US_2|2.1MB/s
-  - cheng·🇬🇧[www.v2nodes.com] ss-GB-1626...
-  - cheng·🇺🇸 美国 | USA 9
-  - ermaozi·🇺🇸 美国 | USA 14
-  - ermaozi·🇺🇸 美国 | USA 8
+  - 'cheng·🇺🇸 美国 | USA #4'
+  - anaer·美国 267
   - cheng·🇺🇸 美国 | USA 7
-  - cheng·🇺🇸US_22|2.3MB/s
-  - ermaozi·🇺🇸 美国 | USA 10
-  - cheng·🇺🇸US_3|2.0MB/s
-  - cheng·🇺🇸US_26|2.4MB/s
+  - cheng·🇺🇸US_4|3.7MB/s
+  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 5
+  - cheng·🇺🇸 美国 | USA 13
+  - ermaozi·🇺🇸 美国 | USA 17
+  - cheng·🇺🇸US_7|3.3MB/s
+  - cheng·🇺🇸 美国 | USA 17
+  - 'cheng·🇺🇸 美国 | USA #3'
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  - anaer·美国 253
+  - anaer·美国 223
+  - cheng·🇺🇸US_1|2.0MB/s
+  - cheng·🇺🇸US_5|3.6MB/s
+  - ermaozi·🇬🇧[www.v2nodes.com] ss-GB-1626...
   - cheng·🇺🇸 美国 | USA 12
+  - cheng·🇺🇸US_2|2.1MB/s
+  - cheng·🇺🇸 美国 | USA 9
+  - cheng·🇬🇧 英国 | GBR
+  - ermaozi·🇺🇸 美国 | USA 8
+  - ermaozi·🇺🇸US-🚀@VPNine1
+  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 7
+  - cheng·🇺🇸US_22|2.3MB/s
+  - cheng·🇬🇧 英国 | GBR 2
+  - cheng·🇺🇸US_3|2.0MB/s
+  - cheng·🇺🇸 美国 | USA
+  - ermaozi·🇺🇸 美国 | USA 5
+  - ermaozi·🇺🇸 美国 | USA 10
+  - cheng·🇺🇸US_26|2.4MB/s
+  - ermaozi·🇺🇸US_12|3.3MB/s
   - ermaozi·🇺🇸US_13|1.1MB/s
+  - ermaozi·🇺🇸US_9|3.5MB/s|R002-260618
   - ermaozi·🇺🇸US_11|3.5MB/s|R002-260618
   - ermaozi·🇺🇸US_15|1.5MB/s
-  - ermaozi·🇺🇸US-🚀@VPNine1
-  - ermaozi·🇺🇸US_12|3.3MB/s
-  - ermaozi·🇺🇸US_9|3.5MB/s|R002-260618
   - ermaozi·🇺🇸US_10|3.1MB/s
-  - ermaozi·🇺🇸US_14|2.1MB/s
+  - anaer·美国 225
   - 'ermaozi·🇺🇸 美国 | USA #1'
-  - 'cheng·🇯🇵 日本 | JPN #1'
+  - ermaozi·🇷🇺 俄罗斯 | RUS
   - ermaozi·🇨🇳 CN_34
-  - ermaozi·🇹🇭[www.v2nodes.com] vless-TH-1...
   - anaer·美国 271
-  - anaer·美国 253
-  - anaer·美国 267
-  - anaer·美国 261
+  - 'cheng·🇩🇪 德国 | DEU #2'
+  - ermaozi·🇺🇸US_14|2.1MB/s
+  - ermaozi·🇹🇭[www.v2nodes.com] vless-TH-1...
 - name: 🔀 故障转移
   type: fallback
   proxies: *id001
