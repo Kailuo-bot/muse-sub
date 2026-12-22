@@ -1,8 +1,8 @@
 # muse v4 —— Clash Meta (mihomo) 配置
 # v4 规则(2026-11-09 用户指定): 只收美国(US)的节点;
 #          地区按服务器 IP 归属判定, CDN 前置节点按节点名标注的国家判定, 无法判定地区的一律不收。
-# v5 验证(2026-12-22 02:10 UTC GitHub Actions 自动更新): 候选 877 个美国节点端到端测速,
-#          本文件仅含测通的 140 个节点(双死对照正常);
+# v5 验证(2026-12-22 08:53 UTC GitHub Actions 自动更新): 候选 882 个美国节点端到端测速,
+#          本文件仅含测通的 112 个节点(双死对照正常);
 #          测通只证明节点全球真活, 不保证国内网络直连可达, 自动选择组会再筛一层。
 mixed-port: 7890
 allow-lan: false
@@ -22,6 +22,696 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
+- name: anaer·美国 288
+  type: vmess
+  network: tcp
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  tls: false
+  alterId: 0
+  cipher: aes-128-gcm
+- name: anaer·美国 445
+  type: vmess
+  network: tcp
+  server: 23.82.138.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 419
+  type: vmess
+  network: tcp
+  server: 162.251.62.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- cipher: aes-256-gcm
+  name: 'nmw·🇺🇸 美国 | USA #13'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.74
+  type: ss
+- name: anaer·美国 449
+  type: vmess
+  network: tcp
+  server: 38.91.107.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 399
+  type: vmess
+  network: tcp
+  server: 67.220.95.24
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·罗马尼亚 012
+  type: vmess
+  network: tcp
+  server: 185.230.230.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 446
+  type: vmess
+  network: tcp
+  server: 38.86.135.159
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 447
+  type: vmess
+  network: tcp
+  server: 38.91.106.13
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 362
+  type: vmess
+  network: tcp
+  server: 169.197.140.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·捷克 003
+  type: vmess
+  network: tcp
+  server: 45.86.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 418
+  type: vmess
+  network: tcp
+  server: 162.251.62.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 448
+  type: vmess
+  network: tcp
+  server: 38.91.106.143
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 451
+  type: vmess
+  network: tcp
+  server: 38.107.226.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 455
+  type: vmess
+  network: tcp
+  server: 38.110.1.151
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 286
+  type: vmess
+  network: tcp
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: aes-128-gcm
+- alterId: 0
+  cipher: auto
+  name: nmw·🇺🇸 美国 | USA 12
+  port: 11371
+  server: 185.230.230.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: anaer·罗马尼亚 011
+  type: vmess
+  network: tcp
+  server: 185.230.230.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ermaozi·🇺🇸 美国 | USA 6
+  server: 178.156.195.20
+  port: 443
+  type: vless
+  uuid: b6f2f614-c456-489d-9560-c58f0e2c07cb
+  tls: true
+  flow: xtls-rprx-vision
+  servername: static.243.48.222.5.clients.your-server.de
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- cipher: aes-256-gcm
+  name: 'nmw·🇺🇸 美国 | USA #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
+  type: ss
+  udp: true
+- name: anaer·美国 392
+  type: vmess
+  network: tcp
+  server: 216.122.186.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·西班牙 018
+  type: vmess
+  network: tcp
+  server: 185.215.132.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 410
+  type: vmess
+  network: tcp
+  server: 142.202.48.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·西班牙 017
+  type: vmess
+  network: tcp
+  server: 185.215.132.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 429
+  type: vmess
+  network: tcp
+  server: 173.232.182.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 430
+  type: vmess
+  network: tcp
+  server: 173.232.182.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 433
+  type: vmess
+  network: tcp
+  server: 173.232.182.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 434
+  type: vmess
+  network: tcp
+  server: 173.232.182.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 363
+  type: vmess
+  network: tcp
+  server: 173.232.182.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 435
+  type: vmess
+  network: tcp
+  server: 173.232.182.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 443
+  type: vmess
+  network: tcp
+  server: 216.122.186.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 432
+  type: vmess
+  network: tcp
+  server: 173.232.182.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 385
+  type: vmess
+  network: tcp
+  server: 173.232.182.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 431
+  type: vmess
+  network: tcp
+  server: 173.232.182.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 436
+  type: vmess
+  network: tcp
+  server: 173.232.182.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- cipher: aes-256-gcm
+  name: 'cheng·🏳[www.v2nodes.com] ss- #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.63
+  type: ss
+- name: anaer·希腊 001
+  type: vmess
+  network: tcp
+  server: 185.155.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 450
+  type: vmess
+  network: tcp
+  server: 38.99.82.25
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 386
+  type: vmess
+  network: tcp
+  server: 173.249.164.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸US_7|3.3MB/s
+  port: 11371
+  server: 173.232.182.114
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: anaer·美国 437
+  type: vmess
+  network: tcp
+  server: 173.232.186.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 457
+  type: vmess
+  network: tcp
+  server: 38.128.66.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 383
+  type: vmess
+  network: tcp
+  server: 173.232.182.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·加拿大 009
+  type: vmess
+  network: tcp
+  server: 38.64.138.149
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 1278
+  type: vmess
+  network: tcp
+  server: 173.232.182.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·乌克兰 022
+  type: vmess
+  network: tcp
+  server: 92.113.194.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 384
+  type: vmess
+  network: tcp
+  server: 173.232.182.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 764
+  type: vless
+  network: ws
+  server: 104.25.140.242
+  port: 443
+  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
+  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+    path: /ef76a487a3a6a1fb?ed=2560
+- name: anaer·美国 417
+  type: vmess
+  network: tcp
+  server: 162.251.60.97
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ermaozi·US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: anaer·美国 416
+  type: vmess
+  network: tcp
+  server: 162.211.120.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·伊朗 099
+  type: vmess
+  network: tcp
+  server: 31.56.102.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·伊朗 100
+  type: vmess
+  network: tcp
+  server: 31.56.102.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·英国 077
+  type: vmess
+  network: tcp
+  server: 62.169.132.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸US_5|3.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.18
+  type: ss
+- name: anaer·以色列 003
+  type: vmess
+  network: tcp
+  server: 149.88.108.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·荷兰 016
+  type: vmess
+  network: tcp
+  server: 45.129.133.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 379
+  type: vmess
+  network: tcp
+  server: 40.27.216.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 380
+  type: vmess
+  network: tcp
+  server: 40.27.216.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 396
+  type: vmess
+  network: tcp
+  server: 40.27.216.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ermaozi·🇺🇸US_16|2.1MB/s
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 3
+  server: 40.27.216.61
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: anaer·美国 400
+  type: vmess
+  network: tcp
+  server: 68.233.32.20
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: '0'
+  cipher: auto
+  name: cheng·🇺🇸US_4|3.7MB/s
+  network: tcp
+  port: 1270
+  server: 40.27.216.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: anaer·美国 560
+  type: vless
+  network: ws
+  server: 8.6.112.0
+  port: 443
+  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
+  servername: worker3.jiyaho8345.workers.dev
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: worker3.jiyaho8345.workers.dev
+- cipher: aes-256-gcm
+  name: 'cheng·🇬🇧[www.v2nodes.com] ss-GB-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸 美国 | USA 9
+  port: 1270
+  server: 40.27.216.44
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸US_1|2.0MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.27
+  type: ss
+  udp: true
+- name: anaer·美国 422
+  type: vmess
+  network: tcp
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+- cipher: aes-256-gcm
+  name: 'nmw·🇺🇸 美国 | USA #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.81
+  type: ss
 - name: ermaozi·🇺🇸 美国 | USA 2
   server: 129.153.220.80
   port: 443
@@ -29,6 +719,100 @@ proxies:
   password: a1af96a453698e684a4837a5112cb1b2
   auth: a1af96a453698e684a4837a5112cb1b2
   skip-cert-verify: true
+- name: anaer·美国 414
+  type: vmess
+  network: tcp
+  server: 149.22.94.216
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 401
+  type: vmess
+  network: tcp
+  server: 69.33.238.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 248
+  type: vmess
+  network: tcp
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  udp: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 428
+  type: vmess
+  network: tcp
+  server: 173.208.207.210
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: 0
+  cipher: auto
+  name: nmw·🇺🇸 美国 | USA 8
+  port: 1270
+  server: 45.43.206.107
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸 美国 | USA 10
+  port: 11371
+  server: 45.43.206.159
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸US_26|2.4MB/s
+  network: tcp
+  port: 11371
+  server: 185.122.130.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸 美国 | USA 7
+  port: 11371
+  server: 176.116.34.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: anaer·美国 382
+  type: vmess
+  network: tcp
+  server: 76.9.109.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
 - name: anaer·罗马尼亚 010
   type: vmess
   network: tcp
@@ -41,46 +825,14 @@ proxies:
   cipher: auto
 - alterId: 0
   cipher: auto
-  name: cheng·🇺🇸 美国 | USA 18
+  name: cheng·🇺🇸 美国 | USA 5
   port: 1270
-  server: 45.43.192.35
+  server: 158.173.6.208
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: cheng·🇬🇧 英国 | GBR 2
-  port: 1270
-  server: 176.126.194.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 4
-  server: 45.43.192.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: anaer·罗马尼亚 007
-  type: vmess
-  network: tcp
-  server: 176.126.194.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
 - name: anaer·罗马尼亚 006
   type: vmess
   network: tcp
@@ -91,27 +843,174 @@ proxies:
   tls: true
   alterId: 0
   cipher: auto
+- name: anaer·美国 402
+  type: vmess
+  network: tcp
+  server: 76.9.109.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 025
+  type: vmess
+  network: tcp
+  server: 76.9.109.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  delay: 1017
 - alterId: 0
   cipher: auto
-  name: cheng·🇺🇸 美国 | USA 10
+  name: cheng·🇺🇸US_2|2.1MB/s
   port: 1270
-  server: 45.43.206.98
+  server: 76.9.109.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: anaer·美国 361
+  type: vmess
+  network: tcp
+  server: 76.9.109.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 409
+  type: vmess
+  network: tcp
+  server: 139.64.165.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸US_22|2.3MB/s
+  network: tcp
+  port: 1270
+  server: 176.126.194.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸 美国 | USA 4
+  port: 1270
+  server: 45.43.192.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: anaer·罗马尼亚 007
+  type: vmess
+  network: tcp
+  server: 176.126.194.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- alterId: 0
+  cipher: auto
+  name: nmw·🇺🇸 美国 | USA 14
+  port: 11371
+  server: 76.9.109.42
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 10
-  server: 45.43.206.159
+- alterId: 0
+  cipher: auto
+  name: cheng·🇺🇸US_3|2.0MB/s
+  network: tcp
   port: 11371
+  server: 185.122.130.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: anaer·美国 381
+  type: vmess
+  network: tcp
+  server: 69.10.173.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
+- name: ermaozi·ProxyPool | 🇬🇧 英国 | GBR
+  server: 185.122.130.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: nmw·🇺🇸 美国 | USA 10
+  port: 1270
+  server: 188.208.51.17
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: anaer·英国 105
+  type: vmess
+  network: tcp
+  server: 185.116.172.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: anaer·美国 250
+  type: vless
+  network: ws
+  server: 38.107.236.166
+  port: 8443
+  uuid: 48572af1-d091-457b-a86e-4a457e99927f
+  servername: 3h-unitedstates3.09vpn.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  packet-encoding: xudp
+  ws-opts:
+    headers:
+      Host: 3h-unitedstates3.09vpn.com
+    path: /vless/
 - name: ermaozi·🇺🇸US_12|3.3MB/s
   port: 9002
   server: 138.199.35.200
@@ -136,81 +1035,6 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 4
-  port: 11371
-  server: 45.43.192.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 8
-  port: 1270
-  server: 45.43.206.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: ermaozi·🇺🇸US_13|1.1MB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 'cheng·🇬🇧 英国 | GBR #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 'cheng·🇬🇧[www.v2nodes.com] ss-GB-1626... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 'cheng·🇬🇧[www.v2nodes.com] ss-GB-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.18
-  type: ss
-- name: ermaozi·US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: anaer·美国 001
-  type: vless
-  network: ws
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  tls: false
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: anaer·美国 422
-  type: vmess
-  network: tcp
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
 - name: ermaozi·🇺🇸US_9|3.5MB/s|R002-260618
   password: 'null'
   port: 9002
@@ -235,670 +1059,18 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 7
-  port: 1270
-  server: 172.252.128.8
-  servername: xmfhlpy.com
+- name: ermaozi·🇺🇸US_13|1.1MB/s
+  port: 9002
+  server: 138.199.35.212
   skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: anaer·美国 854
-  type: vless
-  network: ws
-  server: 104.19.52.70
-  port: 8443
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  servername: edge-fef90023.pages.dev
-  skip-cert-verify: false
-  tls: true
+  type: http
   udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: edge-fef90023.pages.dev
-    path: /fp=chrome
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸US_8|2.2MB/s
-  network: tcp
-  port: 11371
-  server: 185.122.130.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: ermaozi·🇺🇸US_26|2.4MB/s
-  network: tcp
-  port: 11371
-  server: 185.122.130.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: ermaozi·ProxyPool | 🇬🇧 英国 | GBR
-  server: 185.122.130.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: anaer·美国 553
-  type: vless
-  network: ws
-  server: 172.67.160.192
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  servername: nuclear.us.kg
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: nuclear.us.kg
-    path: /free/103.101.153.32:443
-- name: anaer·美国 552
-  type: vless
-  network: ws
-  server: 104.21.14.232
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  servername: nuclear.us.kg
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: nuclear.us.kg
-    path: /free/103.101.153.32:443
-- name: anaer·美国 248
+  x-toolall-mihomo: true
+- name: anaer·荷兰 013
   type: vmess
   network: tcp
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 002
-  type: vless
-  network: ws
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  servername: ip.sb
-  tls: false
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- name: anaer·美国 764
-  type: vless
-  network: ws
-  server: 104.25.140.242
-  port: 443
-  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
-  servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-    path: /ef76a487a3a6a1fb?ed=2560
-- name: anaer·美国 363
-  type: vmess
-  network: tcp
-  server: 173.232.182.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 384
-  type: vmess
-  network: tcp
-  server: 173.232.182.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 433
-  type: vmess
-  network: tcp
-  server: 173.232.182.152
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 385
-  type: vmess
-  network: tcp
-  server: 173.232.182.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 383
-  type: vmess
-  network: tcp
-  server: 173.232.182.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 436
-  type: vmess
-  network: tcp
-  server: 173.232.182.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 551
-  type: vless
-  network: ws
-  server: 104.18.32.47
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  servername: nuclear.us.kg
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: nuclear.us.kg
-    path: /free/1.226.227.169:50001
-- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 7
-  server: 176.116.34.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: anaer·美国 554
-  type: vless
-  network: ws
-  server: nuclear.us.kg
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  servername: nuclear.us.kg
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: nuclear.us.kg
-    path: /free/103.101.153.32:443
-- name: anaer·美国 429
-  type: vmess
-  network: tcp
-  server: 173.232.182.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 434
-  type: vmess
-  network: tcp
-  server: 173.232.182.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸US_7|3.2MB/s
-  network: tcp
-  port: 11371
-  server: 173.232.182.114
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: anaer·美国 431
-  type: vmess
-  network: tcp
-  server: 173.232.182.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 852
-  type: vless
-  network: ws
-  server: 104.24.24.104
-  port: 443
-  uuid: fcb837fd-eb72-4944-b09a-2342188a41f3
-  servername: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-    path: /1180286ff800fff7?ed=2560
-- alterId: '0'
-  cipher: auto
-  name: cheng·🇺🇸US_6|3.2MB/s
-  network: tcp
-  port: 1270
-  server: 173.232.182.44
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: anaer·美国 432
-  type: vmess
-  network: tcp
-  server: 173.232.182.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 435
-  type: vmess
-  network: tcp
-  server: 173.232.182.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 628
-  type: vless
-  network: ws
-  server: 172.64.149.192
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
-    path: /
-- name: anaer·美国 820
-  type: vless
-  network: ws
-  server: 172.66.47.45
-  port: 443
-  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
-  servername: ezaccess-project-f62c30.pages.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: ezaccess-project-f62c30.pages.dev
-    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-- name: anaer·美国 560
-  type: vless
-  network: ws
-  server: 8.6.112.0
-  port: 443
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
-  servername: worker3.jiyaho8345.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: worker3.jiyaho8345.workers.dev
-- name: anaer·美国 381
-  type: vmess
-  network: tcp
-  server: 69.10.173.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 646
-  type: vless
-  network: ws
-  server: 172.67.75.194
-  port: 8443
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  servername: c7dabe95.proxy-978.pages.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-    path: /
-- name: anaer·美国 853
-  type: vless
-  network: ws
-  server: 172.67.160.81
-  port: 443
-  uuid: fcb837fd-eb72-4944-b09a-2342188a41f3
-  servername: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
-    path: /1180286ff800fff7?ed=2560
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 3
-  port: 1270
-  server: 173.232.182.71
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: anaer·美国 430
-  type: vmess
-  network: tcp
-  server: 173.232.182.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·乌克兰 022
-  type: vmess
-  network: tcp
-  server: 92.113.194.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 851
-  type: vless
-  network: ws
-  server: 104.17.3.81
-  port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  servername: nautica-cff.kloningstrife002.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-    path: /138.2.74.219-28616
-- name: anaer·美国 386
-  type: vmess
-  network: tcp
-  server: 173.249.164.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 292
-  type: vmess
-  network: tcp
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 550
-  type: vless
-  network: ws
-  server: 172.64.80.1
-  port: 2083
-  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
-  servername: fans.liverpool.qzz.io
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: fans.liverpool.qzz.io
-    path: /eyJqdW5rIjoiY0Y0cENQUmxsNyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0
-- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 5
-  server: 158.173.6.208
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: anaer·美国 286
-  type: vmess
-  network: tcp
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  udp: true
-  alterId: 0
-  cipher: aes-128-gcm
-- name: anaer·美国 742
-  type: vless
-  network: ws
-  server: 172.67.208.235
-  port: 2096
-  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
-  servername: courses.mftplus.qzz.io
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: courses.mftplus.qzz.io
-    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-- cipher: aes-256-gcm
-  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 76.9.109.81
-  type: ss
-- name: anaer·美国 288
-  type: vmess
-  network: tcp
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  tls: false
-  alterId: 0
-  cipher: aes-128-gcm
-- name: anaer·美国 645
-  type: vless
-  network: ws
-  server: 172.67.161.104
-  port: 443
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  servername: c7dabe95.proxy-978.pages.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-    path: /
-- name: anaer·美国 010
-  type: vless
-  network: http
-  server: user.samesung.tr
-  port: 8080
-  uuid: faa08775-2a08-4631-8de5-a3f510275c4d
-  tls: false
-  udp: true
-  http-opts:
-    headers:
-      Host:
-      - newde2.setmedia.ir
-    method: GET
-    path:
-    - /digikala
-- name: anaer·美国 627
-  type: vless
-  network: ws
-  server: 172.64.147.91
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-    path: /?ed
-- name: anaer·美国 610
-  type: vless
-  network: ws
-  server: 172.64.147.2
-  port: 443
-  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
-  servername: vltj.qzz.io
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: vltj.qzz.io
-    path: /id-pusat
-- name: anaer·美国 392
-  type: vmess
-  network: tcp
-  server: 216.122.186.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 443
-  type: vmess
-  network: tcp
-  server: 216.122.186.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·西班牙 017
-  type: vmess
-  network: tcp
-  server: 185.215.132.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·西班牙 018
-  type: vmess
-  network: tcp
-  server: 185.215.132.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 445
-  type: vmess
-  network: tcp
-  server: 23.82.138.28
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·英国 105
-  type: vmess
-  network: tcp
-  server: 185.116.172.15
+  server: 194.45.47.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   skip-cert-verify: true
@@ -914,498 +1086,6 @@ proxies:
   udp: true
   alterId: 0
   cipher: auto
-- name: anaer·美国 504
-  type: vless
-  network: ws
-  server: wangcai.cf.877774.xyz
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  servername: ex3r.qzz.io
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: ex3r.qzz.io
-    path: /sg-orcl
-- name: anaer·美国 418
-  type: vmess
-  network: tcp
-  server: 162.251.62.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 419
-  type: vmess
-  network: tcp
-  server: 162.251.62.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·捷克 003
-  type: vmess
-  network: tcp
-  server: 45.86.51.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·罗马尼亚 012
-  type: vmess
-  network: tcp
-  server: 185.230.230.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 402
-  type: vmess
-  network: tcp
-  server: 76.9.109.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·罗马尼亚 011
-  type: vmess
-  network: tcp
-  server: 185.230.230.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ermaozi·🇺🇸 美国 | USA 6
-  server: 178.156.195.20
-  port: 443
-  type: vless
-  uuid: b6f2f614-c456-489d-9560-c58f0e2c07cb
-  tls: true
-  flow: xtls-rprx-vision
-  servername: static.243.48.222.5.clients.your-server.de
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: anaer·美国 457
-  type: vmess
-  network: tcp
-  server: 38.128.66.249
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 626
-  type: vless
-  network: ws
-  server: saas.sin.fan
-  port: 2083
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  servername: vp25.1145678.xyz
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: vp25.1145678.xyz
-    path: /comics/ads/thread
-- cipher: aes-256-gcm
-  name: 'cheng·🏳[www.v2nodes.com] ss- #6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.63
-  type: ss
-- name: anaer·美国 025
-  type: vmess
-  network: tcp
-  server: 76.9.109.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  delay: 1017
-- name: anaer·美国 399
-  type: vmess
-  network: tcp
-  server: 67.220.95.24
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 362
-  type: vmess
-  network: tcp
-  server: 169.197.140.212
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 382
-  type: vmess
-  network: tcp
-  server: 76.9.109.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 409
-  type: vmess
-  network: tcp
-  server: 139.64.165.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 361
-  type: vmess
-  network: tcp
-  server: 76.9.109.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 12
-  port: 11371
-  server: 76.9.109.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 9
-  port: 1270
-  server: 76.9.109.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: anaer·美国 448
-  type: vmess
-  network: tcp
-  server: 38.91.106.143
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 410
-  type: vmess
-  network: tcp
-  server: 142.202.48.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 9
-  server: 40.27.216.44
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: anaer·美国 450
-  type: vmess
-  network: tcp
-  server: 38.99.82.25
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 380
-  type: vmess
-  network: tcp
-  server: 40.27.216.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 449
-  type: vmess
-  network: tcp
-  server: 38.91.107.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·英国 077
-  type: vmess
-  network: tcp
-  server: 62.169.132.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 437
-  type: vmess
-  network: tcp
-  server: 173.232.186.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 417
-  type: vmess
-  network: tcp
-  server: 162.251.60.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 446
-  type: vmess
-  network: tcp
-  server: 38.86.135.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 396
-  type: vmess
-  network: tcp
-  server: 40.27.216.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 416
-  type: vmess
-  network: tcp
-  server: 162.211.120.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·加拿大 009
-  type: vmess
-  network: tcp
-  server: 38.64.138.149
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ermaozi·ProxyPool | 🇺🇸 美国 | USA 3
-  server: 40.27.216.61
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- alterId: 0
-  cipher: auto
-  name: cheng·🇺🇸 美国 | USA 15
-  port: 1270
-  server: 40.27.216.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: anaer·荷兰 016
-  type: vmess
-  network: tcp
-  server: 45.129.133.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 848
-  type: vless
-  network: ws
-  server: 104.20.5.93
-  port: 443
-  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
-  servername: dkt9xnol9qmo.k67412042.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: dkt9xnol9qmo.k67412042.workers.dev
-    path: /stream/NV_CORE/83cadaa213c5?ed
-- name: anaer·希腊 001
-  type: vmess
-  network: tcp
-  server: 185.155.103.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 400
-  type: vmess
-  network: tcp
-  server: 68.233.32.20
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 455
-  type: vmess
-  network: tcp
-  server: 38.110.1.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 401
-  type: vmess
-  network: tcp
-  server: 69.33.238.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·伊朗 100
-  type: vmess
-  network: tcp
-  server: 31.56.102.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·伊朗 099
-  type: vmess
-  network: tcp
-  server: 31.56.102.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 609
-  type: vless
-  network: ws
-  server: 104.27.56.173
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-c67e6a7b76e9
-  servername: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
-    path: /stream/PANEL_ZEUS/c67e6a7b76e9
-- name: anaer·美国 379
-  type: vmess
-  network: tcp
-  server: 40.27.216.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 794
-  type: vless
-  network: ws
-  server: 104.21.54.6
-  port: 443
-  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-  servername: xtdp.akaram-5624-cba.workers.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: xtdp.akaram-5624-cba.workers.dev
-    path: /
-- name: anaer·以色列 003
-  type: vmess
-  network: tcp
-  server: 149.88.108.123
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
 - name: ermaozi·🇺🇸US_14|2.1MB/s
   port: 9443
   server: 38.95.111.226
@@ -1414,51 +1094,6 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: ermaozi·🇺🇸US_16|2.1MB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  type: socks5
-  username: JzufiJ62
-- name: anaer·荷兰 013
-  type: vmess
-  network: tcp
-  server: 194.45.47.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 428
-  type: vmess
-  network: tcp
-  server: 173.208.207.210
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- client-fingerprint: chrome
-  name: cheng·🇩🇪DE_6|3.4MB/s
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: anaer·美国 414
-  type: vmess
-  network: tcp
-  server: 149.22.94.216
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
 - name: anaer·美国 006
   type: vless
   network: ws
@@ -1471,89 +1106,15 @@ proxies:
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
     path: /put
-- name: anaer·美国 451
+- name: anaer·美国 292
   type: vmess
   network: tcp
-  server: 38.107.226.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 904
-  type: vmess
-  network: ws
-  server: cf.877771.xyz
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- name: anaer·美国 278
-  type: vmess
-  network: tcp
-  server: 129.146.143.80
-  port: 48111
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   tls: false
   alterId: 0
   cipher: auto
-- name: anaer·美国 859
-  type: vmess
-  network: ws
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- name: anaer·美国 858
-  type: vmess
-  network: ws
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- name: anaer·美国 447
-  type: vmess
-  network: tcp
-  server: 38.91.106.13
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: anaer·美国 472
-  type: vmess
-  network: ws
-  server: saas.sin.fan
-  port: 80
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: cf5.634193.xyz
-    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
 - name: anaer·美国 898
   type: vmess
   network: ws
@@ -1568,6 +1129,21 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
+- name: anaer·美国 010
+  type: vless
+  network: http
+  server: user.samesung.tr
+  port: 8080
+  uuid: faa08775-2a08-4631-8de5-a3f510275c4d
+  tls: false
+  udp: true
+  http-opts:
+    headers:
+      Host:
+      - newde2.setmedia.ir
+    method: GET
+    path:
+    - /digikala
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -1578,146 +1154,118 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
+  - anaer·美国 288
+  - anaer·美国 445
+  - anaer·美国 419
+  - 'nmw·🇺🇸 美国 | USA #13'
+  - anaer·美国 449
+  - anaer·美国 399
+  - anaer·罗马尼亚 012
+  - anaer·美国 446
+  - anaer·美国 447
+  - anaer·美国 362
+  - anaer·捷克 003
+  - anaer·美国 418
+  - anaer·美国 448
+  - anaer·美国 451
+  - anaer·美国 455
+  - anaer·美国 286
+  - nmw·🇺🇸 美国 | USA 12
+  - anaer·罗马尼亚 011
+  - ermaozi·🇺🇸 美国 | USA 6
+  - 'nmw·🇺🇸 美国 | USA #7'
+  - anaer·美国 392
+  - anaer·西班牙 018
+  - anaer·美国 410
+  - anaer·西班牙 017
+  - anaer·美国 429
+  - anaer·美国 430
+  - anaer·美国 433
+  - anaer·美国 434
+  - anaer·美国 363
+  - anaer·美国 435
+  - anaer·美国 443
+  - anaer·美国 432
+  - anaer·美国 385
+  - anaer·美国 431
+  - anaer·美国 436
+  - 'cheng·🏳[www.v2nodes.com] ss- #6'
+  - anaer·希腊 001
+  - anaer·美国 450
+  - anaer·美国 386
+  - cheng·🇺🇸US_7|3.3MB/s
+  - anaer·美国 437
+  - anaer·美国 457
+  - anaer·美国 383
+  - anaer·加拿大 009
+  - anaer·美国 1278
+  - anaer·乌克兰 022
+  - anaer·美国 384
+  - anaer·美国 764
+  - anaer·美国 417
+  - ermaozi·US_speednode_0027
+  - anaer·美国 416
+  - anaer·伊朗 099
+  - anaer·伊朗 100
+  - anaer·英国 077
+  - cheng·🇺🇸US_5|3.6MB/s
+  - anaer·以色列 003
+  - anaer·荷兰 016
+  - anaer·美国 379
+  - anaer·美国 380
+  - anaer·美国 396
+  - ermaozi·🇺🇸US_16|2.1MB/s
+  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 3
+  - anaer·美国 400
+  - cheng·🇺🇸US_4|3.7MB/s
+  - anaer·美国 560
+  - 'cheng·🇬🇧[www.v2nodes.com] ss-GB-1626... #2'
+  - cheng·🇺🇸 美国 | USA 9
+  - cheng·🇺🇸US_1|2.0MB/s
+  - anaer·美国 422
+  - 'nmw·🇺🇸 美国 | USA #2'
+  - cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
   - ermaozi·🇺🇸 美国 | USA 2
-  - anaer·罗马尼亚 010
-  - cheng·🇺🇸 美国 | USA 18
-  - cheng·🇬🇧 英国 | GBR 2
-  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 4
-  - anaer·罗马尼亚 007
-  - anaer·罗马尼亚 006
+  - anaer·美国 414
+  - anaer·美国 401
+  - anaer·美国 248
+  - anaer·美国 428
+  - nmw·🇺🇸 美国 | USA 8
   - cheng·🇺🇸 美国 | USA 10
-  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 10
+  - cheng·🇺🇸US_26|2.4MB/s
+  - cheng·🇺🇸 美国 | USA 7
+  - anaer·美国 382
+  - anaer·罗马尼亚 010
+  - cheng·🇺🇸 美国 | USA 5
+  - anaer·罗马尼亚 006
+  - anaer·美国 402
+  - anaer·美国 025
+  - cheng·🇺🇸US_2|2.1MB/s
+  - anaer·美国 361
+  - anaer·美国 409
+  - cheng·🇺🇸US_22|2.3MB/s
+  - cheng·🇺🇸 美国 | USA 4
+  - anaer·罗马尼亚 007
+  - nmw·🇺🇸 美国 | USA 14
+  - cheng·🇺🇸US_3|2.0MB/s
+  - anaer·美国 381
+  - ermaozi·ProxyPool | 🇬🇧 英国 | GBR
+  - nmw·🇺🇸 美国 | USA 10
+  - anaer·英国 105
+  - anaer·美国 250
   - ermaozi·🇺🇸US_12|3.3MB/s
   - ermaozi·🇺🇸US_10|3.1MB/s
   - ermaozi·🇺🇸US_15|1.5MB/s
-  - cheng·🇺🇸 美国 | USA 4
-  - cheng·🇺🇸 美国 | USA 8
-  - ermaozi·🇺🇸US_13|1.1MB/s
-  - 'cheng·🇬🇧 英国 | GBR #5'
-  - 'cheng·🇬🇧[www.v2nodes.com] ss-GB-1626... #2'
-  - 'cheng·🇬🇧[www.v2nodes.com] ss-GB-1626... #1'
-  - ermaozi·US_speednode_0027
-  - anaer·美国 001
-  - anaer·美国 422
   - ermaozi·🇺🇸US_9|3.5MB/s|R002-260618
   - ermaozi·🇺🇸US_11|3.5MB/s|R002-260618
-  - cheng·🇺🇸 美国 | USA 7
-  - anaer·美国 854
-  - cheng·🇺🇸US_8|2.2MB/s
-  - ermaozi·🇺🇸US_26|2.4MB/s
-  - ermaozi·ProxyPool | 🇬🇧 英国 | GBR
-  - anaer·美国 553
-  - anaer·美国 552
-  - anaer·美国 248
-  - anaer·美国 002
-  - anaer·美国 764
-  - anaer·美国 363
-  - anaer·美国 384
-  - anaer·美国 433
-  - anaer·美国 385
-  - anaer·美国 383
-  - anaer·美国 436
-  - anaer·美国 551
-  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 7
-  - anaer·美国 554
-  - anaer·美国 429
-  - anaer·美国 434
-  - cheng·🇺🇸US_7|3.2MB/s
-  - anaer·美国 431
-  - anaer·美国 852
-  - cheng·🇺🇸US_6|3.2MB/s
-  - anaer·美国 432
-  - anaer·美国 435
-  - anaer·美国 628
-  - anaer·美国 820
-  - anaer·美国 560
-  - anaer·美国 381
-  - anaer·美国 646
-  - anaer·美国 853
-  - cheng·🇺🇸 美国 | USA 3
-  - anaer·美国 430
-  - anaer·乌克兰 022
-  - anaer·美国 851
-  - anaer·美国 386
-  - anaer·美国 292
-  - anaer·美国 550
-  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 5
-  - anaer·美国 286
-  - anaer·美国 742
-  - cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
-  - anaer·美国 288
-  - anaer·美国 645
-  - anaer·美国 010
-  - anaer·美国 627
-  - anaer·美国 610
-  - anaer·美国 392
-  - anaer·美国 443
-  - anaer·西班牙 017
-  - anaer·西班牙 018
-  - anaer·美国 445
-  - anaer·英国 105
-  - anaer·美国 296
-  - anaer·美国 504
-  - anaer·美国 418
-  - anaer·美国 419
-  - anaer·捷克 003
-  - anaer·罗马尼亚 012
-  - anaer·美国 402
-  - anaer·罗马尼亚 011
-  - ermaozi·🇺🇸 美国 | USA 6
-  - anaer·美国 457
-  - anaer·美国 626
-  - 'cheng·🏳[www.v2nodes.com] ss- #6'
-  - anaer·美国 025
-  - anaer·美国 399
-  - anaer·美国 362
-  - anaer·美国 382
-  - anaer·美国 409
-  - anaer·美国 361
-  - cheng·🇺🇸 美国 | USA 12
-  - cheng·🇺🇸 美国 | USA 9
-  - anaer·美国 448
-  - anaer·美国 410
-  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 9
-  - anaer·美国 450
-  - anaer·美国 380
-  - anaer·美国 449
-  - anaer·英国 077
-  - anaer·美国 437
-  - anaer·美国 417
-  - anaer·美国 446
-  - anaer·美国 396
-  - anaer·美国 416
-  - anaer·加拿大 009
-  - ermaozi·ProxyPool | 🇺🇸 美国 | USA 3
-  - cheng·🇺🇸 美国 | USA 15
-  - anaer·荷兰 016
-  - anaer·美国 848
-  - anaer·希腊 001
-  - anaer·美国 400
-  - anaer·美国 455
-  - anaer·美国 401
-  - anaer·伊朗 100
-  - anaer·伊朗 099
-  - anaer·美国 609
-  - anaer·美国 379
-  - anaer·美国 794
-  - anaer·以色列 003
-  - ermaozi·🇺🇸US_14|2.1MB/s
-  - ermaozi·🇺🇸US_16|2.1MB/s
+  - ermaozi·🇺🇸US_13|1.1MB/s
   - anaer·荷兰 013
-  - anaer·美国 428
-  - cheng·🇩🇪DE_6|3.4MB/s
-  - anaer·美国 414
+  - anaer·美国 296
+  - ermaozi·🇺🇸US_14|2.1MB/s
   - anaer·美国 006
-  - anaer·美国 451
-  - anaer·美国 904
-  - anaer·美国 278
-  - anaer·美国 859
-  - anaer·美国 858
-  - anaer·美国 447
-  - anaer·美国 472
+  - anaer·美国 292
   - anaer·美国 898
+  - anaer·美国 010
 - name: 🔀 故障转移
   type: fallback
   proxies: *id001
