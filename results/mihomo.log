@@ -1,0 +1,8 @@
+time="2026-12-26T13:00:08.051439907Z" level=info msg="Start initial configuration in progress"
+time="2026-12-26T13:00:08.100242591Z" level=info msg="Geodata Loader mode: memconservative"
+time="2026-12-26T13:00:08.100278335Z" level=info msg="Geosite Matcher implementation: succinct"
+time="2026-12-26T13:00:08.100404833Z" level=info msg="Initial configuration complete, total time: 48ms"
+time="2026-12-26T13:00:14.615800539Z" level=warning msg="wrong clientFingerprint:unsafe"
+time="2026-12-26T13:00:14.789022111Z" level=warning msg="wrong clientFingerprint:unsafe"
+time="2026-12-26T13:00:33.980845692Z" level=warning msg="wrong clientFingerprint:unsafe"
+time="2026-12-26T13:00:43.821226292Z" level=warning msg="Mihomo shutting down"

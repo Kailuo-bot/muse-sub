@@ -1,0 +1,24 @@
+{
+ "tested_at_utc": "2026-12-26T13:00:46Z",
+ "sources": {
+  "wz": 0,
+  "cheng": 227,
+  "free18": 4,
+  "anaer": 2435,
+  "ermaozi": 554,
+  "nomorewalls": 222,
+  "passcro": 264
+ },
+ "total_tested": 938,
+ "alive": 181,
+ "dead": 757,
+ "controls": {
+  "CTRL-DEAD-UNROUTABLE": null,
+  "CTRL-DEAD-LOCAL": null
+ },
+ "valid": true,
+ "published": true,
+ "publish_reason": "published",
+ "test_url": "http://www.gstatic.com/generate_204",
+ "note": "Egress: GitHub Actions runner (real internet). Alive here means the node completed a real HTTP request through the proxy; reachability from China networks is not guaranteed by this test alone."
+}
