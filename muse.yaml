@@ -1,8 +1,8 @@
 # muse v4 —— Clash Meta (mihomo) 配置
 # v4 规则(2026-11-09 用户指定): 只收美国(US)的节点;
 #          地区按服务器 IP 归属判定, CDN 前置节点按节点名标注的国家判定, 无法判定地区的一律不收。
-# v5 验证(2026-12-27 18:52 UTC GitHub Actions 自动更新): 候选 121 个美国节点端到端测速,
-#          本文件仅含测通的 116 个节点(双死对照正常);
+# v5 验证(2026-12-27 23:51 UTC GitHub Actions 自动更新): 候选 121 个美国节点端到端测速,
+#          本文件仅含测通的 117 个节点(双死对照正常);
 #          测通只证明节点全球真活, 不保证国内网络直连可达, 自动选择组会再筛一层。
 mixed-port: 7890
 allow-lan: false
@@ -23,10 +23,23 @@ dns:
   - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 'cheng·🏳[www.v2nodes.com] ss- #20'
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.106.176.112
+  type: ss
+- cipher: aes-256-gcm
+  name: ermaozi·🇺🇸US_20|1.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 157.254.25.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 'cheng·🏳[www.v2nodes.com] ss- #21'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
   type: ss
 - name: pass·US_speednode_0271
   server: 188.208.48.9
@@ -34,19 +47,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.99.82.25
-  type: ss
-- name: ermaozi·US_speednode_0289
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true
 - alterId: 0
   cipher: auto
@@ -59,6 +59,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ermaozi·US_speednode_0289
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: pass·US_speednode_0162
   server: 188.208.48.8
   port: 1270
@@ -68,17 +75,6 @@ proxies:
   cipher: auto
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: pass·US_speednode_0270
-  server: 188.208.48.15
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
   servername: xmfhlpy.com
   udp: true
 - name: pass·US_speednode_0255
@@ -103,9 +99,9 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: pass·US_speednode_0272
-  server: 193.151.161.17
-  port: 1270
+- name: pass·US_speednode_0270
+  server: 188.208.48.15
+  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -114,13 +110,19 @@ proxies:
   skip-cert-verify: false
   servername: xmfhlpy.com
   udp: true
-- name: ermaozi·US_speednode_0170
+- name: ermaozi·US_speednode_0179
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.32.9
+  type: ss
 - cipher: aes-256-gcm
   name: cheng·美国3|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -138,35 +140,8 @@ proxies:
   skip-cert-verify: false
   servername: xmfhlpy.com
   udp: true
-- cipher: aes-256-gcm
-  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.32.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 'cheng·🇺🇸 美国 | USA #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 152.233.5.163
-  type: ss
-- name: ermaozi·🇺🇸US_17|1.1MB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: ermaozi·US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: pass·US_speednode_0268
-  server: 188.208.49.8
+- name: pass·US_speednode_0272
+  server: 193.151.161.17
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -175,6 +150,20 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
+  udp: true
+- name: ermaozi·US_speednode_0290
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0170
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
 - cipher: aes-256-gcm
   name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #1'
@@ -182,27 +171,12 @@ proxies:
   port: 19999
   server: 216.122.186.45
   type: ss
-- alterId: 0
-  cipher: auto
-  name: cheng·美国4|@ripaojiedian
-  network: tcp
-  port: 11371
-  server: 188.208.49.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: pass·US_speednode_0236
-  server: 188.208.49.17
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
-  udp: true
+- name: ermaozi·🇺🇸 美国 | USA 4
+  server: 152.233.5.163
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - alterId: 0
   cipher: auto
   name: cheng·🇺🇸 美国4|@ripaojiedian
@@ -214,32 +188,47 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: cheng·美国4|@ripaojiedian
+  network: tcp
+  port: 11371
+  server: 188.208.49.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: ermaozi·🇺🇸US_17|1.1MB/s
+  port: 443
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: ermaozi·🇺🇸US_22|1.1MB/s
+  name: 'cheng·🏳[www.v2nodes.com] ss- #20'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.88.63.29
   type: ss
+- name: pass·US_speednode_0236
+  server: 188.208.49.17
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
   udp: true
 - cipher: aes-256-gcm
-  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.74.31
-  type: ss
-- cipher: aes-256-gcm
-  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.108.41.72
   type: ss
-- cipher: aes-256-gcm
-  name: ermaozi·🇺🇸US_20|1.6MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 157.254.25.9
-  type: ss
-  udp: true
 - name: pass·US_speednode_0165
   server: 68.67.199.44
   port: 1270
@@ -252,42 +241,11 @@ proxies:
   servername: xmfhlpy.com
   udp: true
 - cipher: aes-256-gcm
-  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #2'
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 66.163.114.246
   type: ss
-- cipher: aes-256-gcm
-  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.4.9
-  type: ss
-- cipher: aes-256-gcm
-  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1627...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.116.173.18
-  type: ss
-- cipher: aes-256-gcm
-  name: ermaozi·🇺🇸US_19|2.7MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.116.173.9
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 'cheng·🇺🇸 美国 | USA #7'
-  password: LCvps-199-168-136-193-bak8443
-  port: 443
-  server: 49.51.39.148
-  type: ss
-  udp: true
-- name: ermaozi·🇺🇸US_18|2.0MB/s
-  port: 44499
-  server: 45.61.188.134
-  skip-cert-verify: true
-  type: socks5
 - name: ermaozi·US_speednode_0191
   port: 443
   server: 23.133.176.14
@@ -295,6 +253,55 @@ proxies:
   tls: true
   type: http
   udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 'cheng·🇺🇸 美国 | USA #1'
+  password: LCvps-199-168-136-193-bak8443
+  port: 443
+  server: 49.51.39.148
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: cheng·🇺🇸[www.v2nodes.com] ss-US-1627...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.116.173.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.116.173.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.9
+  type: ss
+- name: pass·US_speednode_0268
+  server: 188.208.49.8
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: cheng·🇺🇸US_1|2.6MB/s
+  network: tcp
+  port: 11371
+  server: 176.126.192.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - name: pass·US_speednode_0183
   server: 140.174.60.5
   port: 443
@@ -309,17 +316,20 @@ proxies:
     short-id: 203a26ad1f416a64
   network: tcp
   udp: true
-- alterId: 0
-  cipher: auto
-  name: ermaozi·🇬🇧 英国 | GBR 3
-  port: 11371
-  server: 176.126.192.15
-  servername: xmfhlpy.com
+- name: ermaozi·🇺🇸US_18|2.0MB/s
+  port: 44499
+  server: 45.61.188.134
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  type: socks5
+- name: cheng·美国5|@ripaojiedian
+  network: tcp
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: ermaozi·🇺🇸 美国 | USA 2
   server: 45.43.206.88
   port: 52014
@@ -344,170 +354,26 @@ proxies:
     headers:
       Host: 152.67.255.223
     path: /
-- name: ermaozi·US_speednode_0283
+- name: ermaozi·US_speednode_0204
   password: None
   port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.200
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0241
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0189
-  password: 'null'
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0194
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0240
-  password: 'null'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0253
+- name: ermaozi·US_speednode_0237
+  password: None
   port: 9002
   server: 138.199.35.195
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0264
-  password: None
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0195
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0228
-  password: None
-  port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0252
-  password: None
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0287
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0200
+- name: ermaozi·US_speednode_0250
   password: 'null'
   port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0219
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0261
-  password: 'null'
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0257
-  password: None
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0225
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0198
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0262
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0205
-  password: None
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0197
-  password: None
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0281
-  password: None
-  port: 9002
-  server: 138.199.35.216
+  server: 138.199.35.196
   skip-cert-verify: true
   tls: true
   type: http
@@ -521,14 +387,127 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0204
+- name: ermaozi·US_speednode_0247
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0194
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0207
   password: None
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0226
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0240
+  password: 'null'
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0257
+  password: None
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0193
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0197
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0206
+  password: None
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0211
+  password: 'null'
   port: 9002
   server: 138.199.35.200
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0229
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0239
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0256
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0231
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0261
+  password: 'null'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: ermaozi·US_speednode_0210
   password: 'null'
   port: 9002
@@ -538,16 +517,33 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0226
+- name: ermaozi·US_speednode_0215
+  password: 'null'
   port: 9002
-  server: 138.199.35.198
+  server: 138.199.35.217
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0231
+  username: 'null'
+- name: ermaozi·US_speednode_0266
+  password: None
   port: 9002
-  server: 138.199.35.214
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0262
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0265
+  port: 9002
+  server: 138.199.35.210
   skip-cert-verify: true
   tls: true
   type: http
@@ -559,13 +555,29 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0235
+- name: ermaozi·US_speednode_0241
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.215
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: ermaozi·US_speednode_0246
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0213
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: ermaozi·US_speednode_0244
   password: 'null'
   port: 9002
@@ -575,10 +587,68 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0206
+- name: ermaozi·US_speednode_0248
   password: None
   port: 9002
-  server: 138.199.35.209
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0260
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0287
+  password: None
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0190
+  password: None
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0254
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0283
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0228
+  password: None
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0249
+  port: 9002
+  server: 138.199.35.206
   skip-cert-verify: true
   tls: true
   type: http
@@ -592,32 +662,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0207
-  password: None
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0230
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0214
-  password: None
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: ermaozi·US_speednode_0186
   port: 9002
   server: 138.199.35.212
@@ -625,17 +669,34 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0260
-  password: None
+- name: ermaozi·US_speednode_0200
+  password: 'null'
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.211
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0265
+  username: 'null'
+- name: ermaozi·US_speednode_0203
+  password: None
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0269
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0195
+  port: 9002
+  server: 138.199.35.197
   skip-cert-verify: true
   tls: true
   type: http
@@ -649,15 +710,29 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0211
+- name: ermaozi·US_speednode_0219
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0225
   password: 'null'
   port: 9002
-  server: 138.199.35.200
+  server: 138.199.35.216
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: ermaozi·US_speednode_0245
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: ermaozi·US_speednode_0251
   port: 9002
   server: 138.199.35.213
@@ -665,41 +740,25 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0193
+- name: ermaozi·US_speednode_0259
   port: 9002
-  server: 138.199.35.204
+  server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0237
+- name: ermaozi·US_speednode_0214
   password: None
   port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0256
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
+  server: 138.199.35.201
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0233
-  password: None
+- name: ermaozi·US_speednode_0238
   port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0277
-  port: 443
-  server: 137.175.22.52
+  server: 138.199.35.209
   skip-cert-verify: true
   tls: true
   type: http
@@ -718,17 +777,42 @@ proxies:
     headers:
       Host: imaginary-warren.video-streams.org
   udp: true
-- name: ermaozi·US_speednode_0266
-  password: None
+- name: ermaozi·US_speednode_0220
+  password: 'null'
   port: 9002
-  server: 138.199.35.213
+  server: 138.199.35.206
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: ermaozi·US_speednode_0264
+  password: None
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0281
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: ermaozi·US_speednode_0199
   port: 443
   server: 137.175.22.96
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0216
+  port: 9002
+  server: 138.199.35.205
   skip-cert-verify: true
   tls: true
   type: http
@@ -740,102 +824,43 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0203
+- name: ermaozi·US_speednode_0277
+  port: 443
+  server: 137.175.22.52
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0233
   password: None
   port: 9002
-  server: 138.199.35.217
+  server: 138.199.35.214
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0238
+- name: ermaozi·US_speednode_0235
   port: 9002
-  server: 138.199.35.209
+  server: 138.199.35.220
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0223
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0246
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0247
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0229
-  password: 'null'
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0254
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0190
+- name: ermaozi·US_speednode_0252
   password: None
   port: 9002
-  server: 138.199.35.202
+  server: 138.199.35.218
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0245
+- name: ermaozi·US_speednode_0253
   port: 9002
-  server: 138.199.35.207
+  server: 138.199.35.195
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0248
-  password: None
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0249
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0250
-  password: 'null'
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: ermaozi·US_speednode_0263
   password: None
   port: 9002
@@ -844,35 +869,34 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ermaozi·US_speednode_0213
+- name: ermaozi·US_speednode_0198
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: ermaozi·US_speednode_0189
   password: 'null'
   port: 9002
-  server: 138.199.35.214
+  server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0215
-  password: 'null'
+- name: ermaozi·US_speednode_0205
+  password: None
   port: 9002
-  server: 138.199.35.217
+  server: 138.199.35.207
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: ermaozi·US_speednode_0216
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0239
+- name: ermaozi·US_speednode_0223
   password: 'null'
   port: 9002
-  server: 138.199.35.197
+  server: 138.199.35.209
   skip-cert-verify: true
   tls: true
   type: http
@@ -887,24 +911,10 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: ermaozi·US_speednode_0259
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0269
-  port: 9002
-  server: 138.199.35.199
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: ermaozi·US_speednode_0220
+- name: ermaozi·US_speednode_0230
   password: 'null'
   port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.220
   skip-cert-verify: true
   tls: true
   type: http
@@ -918,23 +928,6 @@ proxies:
   type: http
   udp: true
   username: bnVsbDpudWxs
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 'cheng·🇺🇸 美国 | USA #3'
-  network: ws
-  port: 22000
-  server: uk.vpn.guardxvpn.com
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
-  ws-opts:
-    headers:
-      Host: uk.vpn.guardxvpn.com
-    path: /vynox-uk-vmess-76d7de1b
 - name: ermaozi·US_speednode_0279
   password: e4b72b531a2d10900519
   port: 443
@@ -944,6 +937,23 @@ proxies:
   type: http
   udp: true
   username: testuser1
+- name: ermaozi·🇺🇸 美国 | USA 3
+  server: uk.vpn.guardxvpn.com
+  port: 22000
+  type: vmess
+  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
+  alterId: 0
+  cipher: auto
+  tls: false
+  alpn:
+  - ''
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vynox-uk-vmess-76d7de1b
+    headers:
+      Host: uk.vpn.guardxvpn.com
+  udp: true
 - alpn:
   - h2
   - http/1.1
@@ -960,15 +970,6 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
-- name: cheng·美国5|@ripaojiedian
-  network: tcp
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 22301
-  server: 38.106.19.247
-  skip-cert-verify: true
-  sni: qwec35.sadmartini.com
-  type: trojan
-  udp: true
 - name: ermaozi·US_speednode_0286
   port: 443
   server: 38.28.193.188
@@ -996,6 +997,12 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.74.31
+  type: ss
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -1006,122 +1013,123 @@ proxy-groups:
 - name: ♻️ 自动选择
   type: url-test
   proxies: &id001
-  - 'cheng·🏳[www.v2nodes.com] ss- #20'
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #4'
+  - ermaozi·🇺🇸US_20|1.6MB/s
+  - 'cheng·🏳[www.v2nodes.com] ss- #21'
   - pass·US_speednode_0271
-  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  - ermaozi·US_speednode_0289
   - ermaozi·🇭🇰 香港 | HKG 2
+  - ermaozi·US_speednode_0289
   - pass·US_speednode_0162
-  - pass·US_speednode_0270
   - pass·US_speednode_0255
   - pass·US_speednode_0280
-  - pass·US_speednode_0272
-  - ermaozi·US_speednode_0170
+  - pass·US_speednode_0270
+  - ermaozi·US_speednode_0179
+  - cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
   - cheng·美国3|@ripaojiedian
   - pass·US_speednode_0227
-  - cheng·🇺🇸[www.v2nodes.com] ss-US-1626...
-  - 'cheng·🇺🇸 美国 | USA #4'
-  - ermaozi·🇺🇸US_17|1.1MB/s
-  - ermaozi·US_speednode_0179
-  - pass·US_speednode_0268
+  - pass·US_speednode_0272
+  - ermaozi·US_speednode_0290
+  - ermaozi·US_speednode_0170
   - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #1'
-  - cheng·美国4|@ripaojiedian
-  - pass·US_speednode_0236
+  - ermaozi·🇺🇸 美国 | USA 4
   - cheng·🇺🇸 美国4|@ripaojiedian
-  - ermaozi·🇺🇸US_22|1.1MB/s
-  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #1'
-  - ermaozi·🇺🇸US_20|1.6MB/s
-  - pass·US_speednode_0165
+  - cheng·美国4|@ripaojiedian
+  - ermaozi·🇺🇸US_17|1.1MB/s
+  - 'cheng·🏳[www.v2nodes.com] ss- #20'
+  - pass·US_speednode_0236
   - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #2'
-  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #4'
-  - cheng·🇺🇸[www.v2nodes.com] ss-US-1627...
-  - ermaozi·🇺🇸US_19|2.7MB/s
-  - 'cheng·🇺🇸 美国 | USA #7'
-  - ermaozi·🇺🇸US_18|2.0MB/s
+  - pass·US_speednode_0165
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #3'
   - ermaozi·US_speednode_0191
+  - 'cheng·🇺🇸 美国 | USA #1'
+  - cheng·🇺🇸[www.v2nodes.com] ss-US-1627...
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1627... #1'
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+  - pass·US_speednode_0268
+  - cheng·🇺🇸US_1|2.6MB/s
   - pass·US_speednode_0183
-  - ermaozi·🇬🇧 英国 | GBR 3
+  - ermaozi·🇺🇸US_18|2.0MB/s
+  - cheng·美国5|@ripaojiedian
   - ermaozi·🇺🇸 美国 | USA 2
   - ermaozi·🇺🇸[www.v2nodes.com] vless-US-1...
-  - ermaozi·US_speednode_0283
-  - ermaozi·US_speednode_0241
-  - ermaozi·US_speednode_0189
-  - ermaozi·US_speednode_0194
-  - ermaozi·US_speednode_0240
-  - ermaozi·US_speednode_0253
-  - ermaozi·US_speednode_0264
-  - ermaozi·US_speednode_0195
-  - ermaozi·US_speednode_0228
-  - ermaozi·US_speednode_0252
-  - ermaozi·US_speednode_0287
-  - ermaozi·US_speednode_0200
-  - ermaozi·US_speednode_0219
-  - ermaozi·US_speednode_0261
-  - ermaozi·US_speednode_0257
-  - ermaozi·US_speednode_0225
-  - ermaozi·US_speednode_0198
-  - ermaozi·US_speednode_0262
-  - ermaozi·US_speednode_0205
-  - ermaozi·US_speednode_0197
-  - ermaozi·US_speednode_0281
-  - ermaozi·US_speednode_0267
   - ermaozi·US_speednode_0204
-  - ermaozi·US_speednode_0210
-  - ermaozi·US_speednode_0226
-  - ermaozi·US_speednode_0231
-  - ermaozi·US_speednode_0234
-  - ermaozi·US_speednode_0235
-  - ermaozi·US_speednode_0244
-  - ermaozi·US_speednode_0206
-  - ermaozi·US_speednode_0185
-  - ermaozi·US_speednode_0207
-  - ermaozi·US_speednode_0230
-  - ermaozi·US_speednode_0214
-  - ermaozi·US_speednode_0186
-  - ermaozi·US_speednode_0260
-  - ermaozi·US_speednode_0265
-  - ermaozi·US_speednode_0242
-  - ermaozi·US_speednode_0211
-  - ermaozi·US_speednode_0251
-  - ermaozi·US_speednode_0193
   - ermaozi·US_speednode_0237
-  - ermaozi·US_speednode_0256
-  - ermaozi·US_speednode_0233
-  - ermaozi·US_speednode_0277
-  - ermaozi·🇺🇸 美国 | USA 6
-  - ermaozi·US_speednode_0266
-  - ermaozi·US_speednode_0199
-  - ermaozi·US_speednode_0298
-  - ermaozi·US_speednode_0203
-  - ermaozi·US_speednode_0238
-  - ermaozi·US_speednode_0223
-  - ermaozi·US_speednode_0246
-  - ermaozi·US_speednode_0247
-  - ermaozi·US_speednode_0229
-  - ermaozi·US_speednode_0254
-  - ermaozi·US_speednode_0190
-  - ermaozi·US_speednode_0245
-  - ermaozi·US_speednode_0248
-  - ermaozi·US_speednode_0249
   - ermaozi·US_speednode_0250
-  - ermaozi·US_speednode_0263
-  - ermaozi·US_speednode_0213
-  - ermaozi·US_speednode_0215
-  - ermaozi·US_speednode_0216
+  - ermaozi·US_speednode_0267
+  - ermaozi·US_speednode_0247
+  - ermaozi·US_speednode_0194
+  - ermaozi·US_speednode_0207
+  - ermaozi·US_speednode_0226
+  - ermaozi·US_speednode_0240
+  - ermaozi·US_speednode_0257
+  - ermaozi·US_speednode_0193
+  - ermaozi·US_speednode_0197
+  - ermaozi·US_speednode_0206
+  - ermaozi·US_speednode_0211
+  - ermaozi·US_speednode_0229
   - ermaozi·US_speednode_0239
-  - ermaozi·US_speednode_0258
-  - ermaozi·US_speednode_0259
+  - ermaozi·US_speednode_0256
+  - ermaozi·US_speednode_0231
+  - ermaozi·US_speednode_0261
+  - ermaozi·US_speednode_0210
+  - ermaozi·US_speednode_0215
+  - ermaozi·US_speednode_0266
+  - ermaozi·US_speednode_0262
+  - ermaozi·US_speednode_0265
+  - ermaozi·US_speednode_0234
+  - ermaozi·US_speednode_0241
+  - ermaozi·US_speednode_0246
+  - ermaozi·US_speednode_0213
+  - ermaozi·US_speednode_0244
+  - ermaozi·US_speednode_0248
+  - ermaozi·US_speednode_0260
+  - ermaozi·US_speednode_0287
+  - ermaozi·US_speednode_0190
+  - ermaozi·US_speednode_0254
+  - ermaozi·US_speednode_0283
+  - ermaozi·US_speednode_0228
+  - ermaozi·US_speednode_0249
+  - ermaozi·US_speednode_0185
+  - ermaozi·US_speednode_0186
+  - ermaozi·US_speednode_0200
+  - ermaozi·US_speednode_0203
   - ermaozi·US_speednode_0269
+  - ermaozi·US_speednode_0195
+  - ermaozi·US_speednode_0242
+  - ermaozi·US_speednode_0219
+  - ermaozi·US_speednode_0225
+  - ermaozi·US_speednode_0245
+  - ermaozi·US_speednode_0251
+  - ermaozi·US_speednode_0259
+  - ermaozi·US_speednode_0214
+  - ermaozi·US_speednode_0238
+  - ermaozi·🇺🇸 美国 | USA 6
   - ermaozi·US_speednode_0220
+  - ermaozi·US_speednode_0264
+  - ermaozi·US_speednode_0281
+  - ermaozi·US_speednode_0199
+  - ermaozi·US_speednode_0216
+  - ermaozi·US_speednode_0298
+  - ermaozi·US_speednode_0277
+  - ermaozi·US_speednode_0233
+  - ermaozi·US_speednode_0235
+  - ermaozi·US_speednode_0252
+  - ermaozi·US_speednode_0253
+  - ermaozi·US_speednode_0263
+  - ermaozi·US_speednode_0198
+  - ermaozi·US_speednode_0189
+  - ermaozi·US_speednode_0205
+  - ermaozi·US_speednode_0223
+  - ermaozi·US_speednode_0258
+  - ermaozi·US_speednode_0230
   - ermaozi·US_speednode_0232
-  - 'cheng·🇺🇸 美国 | USA #3'
   - ermaozi·US_speednode_0279
+  - ermaozi·🇺🇸 美国 | USA 3
   - ermaozi·🇵🇱 波兰 | POL
-  - cheng·美国5|@ripaojiedian
   - ermaozi·US_speednode_0286
   - ermaozi·🇹🇭[www.v2nodes.com] vless-TH-1...
   - ermaozi·🇺🇸US_8|1.0MB/s
+  - 'cheng·🇺🇸[www.v2nodes.com] ss-US-1626... #2'
 - name: 🔀 故障转移
   type: fallback
   proxies: *id001
