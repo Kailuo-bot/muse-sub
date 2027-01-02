@@ -1,0 +1,32 @@
+[19:25:32] slot wz: wz failed: HTTP Error 404: Not Found
+[19:25:33] slot wz: cheng 170
+[19:25:33] slot free18: free18 only 4 (< 584), trying fallback
+[19:25:33] slot free18: anaer 1454
+[19:25:34] slot ermaozi: ermaozi 516
+[19:25:34] slot nomorewalls: nomorewalls 166
+[19:25:34] slot passcro: passcro 138
+[19:25:34] downloading geoip.metadb from https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.metadb
+[19:25:35] geoip db: /home/runner/work/muse-sub/muse-sub/mihomo-data/geoip.metadb 8604886 bytes
+[19:25:35] raw 2444 deduped 1969
+[19:25:57] endpoints 1870 tcp-ok 833
+[19:26:14] candidate kept 490 dropped {'tcp': 1056, 'region': 423}
+[19:26:15] mihomo up: {'meta': True, 'version': 'v1.19.33'}
+[19:26:29] delay sweep done in 13.5s: alive 115/492
+[19:26:36] retry done in 7.5s: failed was 377, alive now 115
+[19:26:36] controls: {'CTRL-DEAD-UNROUTABLE': None, 'CTRL-DEAD-LOCAL': None} -> test valid: True
+[19:26:36] mihomo -t rc=0: onservative"
+time="2027-01-02T19:26:36.724833056Z" level=info msg="Geosite Matcher implementation: succinct"
+time="2027-01-02T19:26:36.725032777Z" level=info msg="Initial configuration complete, total time: 11ms"
+configuration file /home/runner/work/muse-sub/muse-sub/muse-new.yaml test is successful
+[19:26:36] git config user.name node-test rc=0 
+[19:26:36] git config user.email actions@users.noreply.github.com rc=0 
+[19:26:36] git fetch origin main rc=0 From https://github.com/Kailuo-bot/muse-sub
+ * branch            main       -> FETCH_HEAD
+[19:26:37] git reset --soft origin/main rc=0 
+[19:26:37] git add muse.yaml rc=0 
+[19:26:37] git commit -m muse verified 115 nodes (candidates 490) 2027-01-02T19:26:37Z rc=0 [main ded3e56] muse verified 115 nodes (candidates 490) 2027-01-02T19:26:37Z
+ 1 file changed, 503 insertions(+), 1263 deletions(-)
+[19:26:38] git push origin HEAD:main rc=0 To https://github.com/Kailuo-bot/muse-sub
+   a5a457f..ded3e56  HEAD -> main
+[19:26:38] jsDelivr purge: HTTP 200
+[19:26:38] summary: {'tested_at_utc': '2027-01-02T19:26:38Z', 'sources': {'wz': 0, 'cheng': 170, 'free18': 4, 'anaer': 1454, 'ermaozi': 516, 'nomorewalls': 166, 'passcro': 138}, 'total_tested': 490, 'alive': 115, 'dead': 375, 'controls': {'CTRL-DEAD-UNROUTABLE': None, 'CTRL-DEAD-LOCAL': None}, 'valid': True, 'published': True, 'publish_reason': 'published', 'test_url': 'http://www.gstatic.com/generate_204', 'note': 'Egress: GitHub Actions runner (real internet). Alive here means the node completed a real HTTP request through the proxy; reachability from China networks is not guaranteed by this test alone.'}
